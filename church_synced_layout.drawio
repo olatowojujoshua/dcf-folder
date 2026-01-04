@@ -1,0 +1,248 @@
+
+<mxfile host="app.diagrams.net">
+  <diagram name="Synced Church Layout">
+    <mxGraphModel>
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        
+    <mxCell id="2" value="CHURCH 12.8m x 9m"
+        style="shape=rectangle;whiteSpace=wrap;html=1;strokeWidth=3;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="20"
+                    width="64.0"
+                    height="45"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="3" value="ALTAR (8m)"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#ffeeee;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="20"
+                    width="64.0"
+                    height="10"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="4" value="LEFT SECTION (4.0m)"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#f0f9ff;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="30"
+                    width="20.0"
+                    height="35"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="5" value="CENTER SECTION (4.8m)"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#fff8e6;" vertex="1" parent="1">
+        <mxGeometry x="40.0"
+                    y="30"
+                    width="24.0"
+                    height="35"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="6" value="RIGHT SECTION (4.0m)"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#f9f0ff;" vertex="1" parent="1">
+        <mxGeometry x="64.0"
+                    y="30"
+                    width="20.0"
+                    height="35"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="100" value="LEFT Row 1"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="30.0"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="101" value="LEFT Row 2"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="34.5"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="102" value="LEFT Row 3"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="39.0"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="103" value="LEFT Row 4"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="43.5"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="104" value="LEFT Row 5"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="48.0"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="105" value="LEFT Row 6"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="52.5"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="106" value="LEFT Row 7"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="20"
+                    y="57.0"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="300" value="CENTER Row 1"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="40.0"
+                    y="30.0"
+                    width="24.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="301" value="CENTER Row 2"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="40.0"
+                    y="34.5"
+                    width="24.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="302" value="CENTER Row 3"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="40.0"
+                    y="39.0"
+                    width="24.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="303" value="CENTER Row 4"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="40.0"
+                    y="43.5"
+                    width="24.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="304" value="CENTER Row 5"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="40.0"
+                    y="48.0"
+                    width="24.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="305" value="CENTER Row 6"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="40.0"
+                    y="52.5"
+                    width="24.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="306" value="CENTER Row 7"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="40.0"
+                    y="57.0"
+                    width="24.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="500" value="RIGHT Row 1"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="64.0"
+                    y="30.0"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="501" value="RIGHT Row 2"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="64.0"
+                    y="34.5"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="502" value="RIGHT Row 3"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="64.0"
+                    y="39.0"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="503" value="RIGHT Row 4"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="64.0"
+                    y="43.5"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="504" value="RIGHT Row 5"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="64.0"
+                    y="48.0"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="505" value="RIGHT Row 6"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="64.0"
+                    y="52.5"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+    <mxCell id="506" value="RIGHT Row 7"
+        style="shape=rectangle;whiteSpace=wrap;html=1;fillColor=#d0ffd0;strokeColor=#009900;" vertex="1" parent="1">
+        <mxGeometry x="64.0"
+                    y="57.0"
+                    width="20.0"
+                    height="4.0"
+                    as="geometry"/>
+    </mxCell>
+    
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
